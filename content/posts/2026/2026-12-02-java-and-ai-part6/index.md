@@ -2,7 +2,7 @@
 title: "☕️ Java à l'ère de l'IA 🤖 - partie 6 : MCP"
 description: "More human than human is our motto. ©Eldon Tyrell"
 link: /2026-12-02-java-and-ai-part6
-image: cover.jpeg
+image: cover.png
 tags:
   - Java
   - IA
@@ -10,6 +10,8 @@ tags:
   - MCP
 author: wildagsx
 ---
+
+🏴󠁧󠁢󠁥󠁮󠁧󠁿 You can find the English version of this article [here]({site.url}2026-12-02-java-and-ai-part6-en) 🏴󠁧󠁢󠁥󠁮󠁧󠁿.
 
 ## TL;DR
 > 🔌 Sixième article de la série sur l'IA dans vos applications Java ☕️, cette fois consacré à **MCP** (_Model Context Protocol_).  
@@ -809,7 +811,7 @@ Le SDK OpenAI ne sait rien de MCP, on lui adjoint donc le [SDK Java officiel de 
 //
 // Docs: https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/gpt-oss-120b/
 // Docs: https://labs.ovhcloud.com/en/mcp-server/
-// Docs: https://modelcontextprotocol.io/sdk/java/mcp-client
+// Docs: https://java.sdk.modelcontextprotocol.io/latest/client/
 
 import com.openai.client.OpenAIClient;
 import com.openai.client.okhttp.OpenAIOkHttpClient;

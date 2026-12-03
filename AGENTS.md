@@ -1,6 +1,7 @@
 # Blog de Stéphane Philippart
 
 Blog personnel (articles techniques en français, traductions en anglais, conférences données), généré avec Quarkus Roq et publié sur GitHub Pages sous le chemin `/blog/`.
+Repo : <https://github.com/philippart-s/blog> (lien des formules de fin d'article).
 
 ## Stack
 

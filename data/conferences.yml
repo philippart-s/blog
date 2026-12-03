@@ -1,3 +1,38 @@
+- title: 🎤 Talks donnés au DevDay 🎤
+  link: /talks/devday-2026/
+  description: Liste des talks donnés lors de la conférence DevDay
+  image: conferences/devday-2026.png
+  author: wilda
+  year: '2026'
+  date: '2026-12-03'
+  name: DevDay
+  postDate: 2026-12-03
+  talksUrl: devday-2026
+  displayDate: 3 décembre 2026
+  excerpt: Talk donné lors du DevDay 2026
+  categories: Conférences
+  talks:
+    - title: 🧰 Les dev containers, la boîte à outils ultime pour les devs ?
+      id: dev-containers
+      location: Mons (🇧🇪)
+      language: Français
+      date: Jeudi 3 décembre 2026
+      time: 10h30 - 10h45
+      duration: 15 minutes
+      pitch: |
+        On a toutes et tous été confronté•es, un jour, à devoir (ré)installer tout notre environnement de développement lors d'un changement de machine. Que ce soit par choix ou juste en mode "on-boarding" lors d'un changement de société, de mission, ... On a aussi, parfois, passé de longues heures pour comprendre quels outils installer pour proposer une PR ou MR dans un projet Open Source.
+
+        Dans encore beaucoup d'autres cas, nous sommes vite confrontés à l'enfer de la configuration des outils et autres frameworks pour faire ce que l'on aime : développer. Et je ne vous parle pas des montées de versions et inter-dépendances 😅...
+
+        Heureusement, il existe une solution à tous ces problèmes : les dev containers.
+
+        Lors de ce tools-in-action, je vous propose de partir à leur découverte. La seule chose que je m'autorise à installer sur ma machine : Docker ! Le reste sera de la gestion de configuration pour que les outils, les frameworks et la gestion des versions et dépendances soit un non-évènement dans votre process de développement.
+
+        Vous repartirez en sachant utiliser les dev containers mais aussi en sachant construire as-code votre stack de développement.
+      source: https://github.com/philippart-s/dev-containers-talk
+      slides: https://philippart-s.github.io/talks-slides/dev-containers/devday-2026/fr/#0
+      replay:
+
 - title: 🎤 Talks donnés à J-Fall 🎤
   link: /talks/j-fall-2026/
   description: Liste des talks donnés lors de la conférence J-Fall

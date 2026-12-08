@@ -1,3 +1,38 @@
+- title: 🎤 Talks donnés à l'AFUP Tours 🎤
+  link: /talks/afup-tours-2026/
+  description: Liste des talks donnés lors du meetup AFUP Tours
+  image: conferences/afup-tours-2026.png
+  author: wilda
+  year: '2026'
+  date: '2026-12-07'
+  name: AFUP Tours
+  postDate: 2026-12-07
+  talksUrl: afup-tours-2026
+  displayDate: 7 décembre 2026
+  excerpt: Talk donné lors du meetup AFUP Tours de décembre 2026
+  categories: Conférences
+  talks:
+    - title: 🧰 Les dev containers, la boîte à outils ultime pour les devs ?
+      id: dev-containers
+      location: Tours (🇫🇷)
+      language: Français
+      date: Lundi 7 décembre 2026
+      time: 19h00
+      duration: 45 minutes
+      pitch: |
+        On a toutes et tous été confronté•es, un jour, à devoir (ré)installer tout notre environnement de développement lors d'un changement de machine. Que ce soit par choix ou juste en mode "on-boarding" lors d'un changement de société, de mission, ... On a aussi, parfois, passé de longues heures pour comprendre quels outils installer pour proposer une PR ou MR dans un projet Open Source.
+
+        Dans encore beaucoup d'autres cas, nous sommes vite confrontés à l'enfer de la configuration des outils et autres frameworks pour faire ce que l'on aime : développer. Et je ne vous parle pas des montées de versions et inter-dépendances 😅...
+
+        Heureusement, il existe une solution à tous ces problèmes : les dev containers.
+
+        Lors de ce tools-in-action, je vous propose de partir à leur découverte. La seule chose que je m'autorise à installer sur ma machine : Docker ! Le reste sera de la gestion de configuration pour que les outils, les frameworks et la gestion des versions et dépendances soit un non-évènement dans votre process de développement.
+
+        Vous repartirez en sachant utiliser les dev containers mais aussi en sachant construire as-code votre stack de développement.
+      source: https://github.com/philippart-s/dev-containers-talk
+      slides: https://philippart-s.github.io/talks-slides/dev-containers/afup-tours-2026/fr/
+      replay: https://youtube.com/live/RqMc_dObQK8?feature=share
+
 - title: 🎤 Talks donnés au DevDay 🎤
   link: /talks/devday-2026/
   description: Liste des talks donnés lors de la conférence DevDay
@@ -17,8 +52,8 @@
       location: Mons (🇧🇪)
       language: Français
       date: Jeudi 3 décembre 2026
-      time: 10h30 - 10h45
-      duration: 15 minutes
+      time: 10h30 - 11h15
+      duration: 45 minutes
       pitch: |
         On a toutes et tous été confronté•es, un jour, à devoir (ré)installer tout notre environnement de développement lors d'un changement de machine. Que ce soit par choix ou juste en mode "on-boarding" lors d'un changement de société, de mission, ... On a aussi, parfois, passé de longues heures pour comprendre quels outils installer pour proposer une PR ou MR dans un projet Open Source.
 
@@ -441,6 +476,41 @@
     source: https://github.com/philippart-s/dev-containers-talk
     slides: https://docs.google.com/presentation/d/e/2PACX-1vRRYh9lPgZ9OXdSOzDDv85cbPWAM4jx7mKHLGPHcozlP7SGN4SwweRqLkUq9FmLdqa-A9FYuxAM9u6i/pub
     replay: https://www.youtube.com/watch?v=ld7TpHAj_xo
+- title: 🎤 Talks donnés à DevQuest 🎤
+  link: /talks/devquest-2026/
+  description: Liste de talks donnés lors de la conférence DevQuest
+  image: conferences/devquest-2026.png
+  author: wilda
+  year: '2026'
+  date: '2026-06-12'
+  name: DevQuest
+  postDate: 2026-06-12
+  talksUrl: devquest-2026
+  displayDate: 12 juin 2026
+  excerpt: Workshop donné lors de DevQuest 2026
+  categories: Conférences
+  talks:
+    - title: 'Développer avec l''IA : et si c''était aussi simple qu''ajouter une librairie ?'
+      id: ai-lib-workshop
+      location: Niort (🇫🇷)
+      language: Français
+      date: Vendredi 12 juin 2026
+      time: 10h00 - 12h00
+      duration: 2h
+      pitch: |
+        Intégrer de l'intelligence artificielle (IA) dans nos développements peut nous paraître plus complexe que de les utiliser dans notre quotidien.
+        
+        Dois-je apprendre un nouveau langage ou une nouvelle stack ?
+        Durant ce workshop nous vous proposons de vous donner tous les éléments pour intégrer l'IA sans quitter votre langage de prédilection : Java 😍. Ce sera l'occasion de découvrir les Frameworks du moments : LangChain4j, Quarkus, ...
+        
+        Nous vous invitons à découvrir toutes les facettes d'un chatbot avec l'IA générative (customiser un prompt, rajouter vos données (RAG), appeler des outils locaux ou distants (MCP) et créer des agents) mais aussi parce que l’IA ne se limite pas aux chatbots : faire de la transcription, créer de l'audio ou même faire un traducteur.
+        
+        À la suite de ce talk vous repartirez avec une boîte à outils vous permettant d'intégrer simplement la puissance des modèles d'IA au sein de vos développements de tous les jours.
+        Et, toujours pour vous simplifier la vie, venez juste avec votre ordinateur et un navigateur Internet, on se charge du reste pour vous construire un environnement de développement aux petits oignons grâce aux CDE.
+      source: https://github.com/devrel-workshop/ai-as-lib-workshop
+      slides: https://docs.google.com/presentation/d/e/2PACX-1vRIWh5yRWFtoFHKSkV9BpwaJXOQCzB4YvX9mu7NazcuOPKpqWPT6PNRFGXozNyClgi6GI_cFeeBOAhe/pub
+      replay:
+
 - title: 🎤 Talks donnés à Paris JUG 🎤
   link: /talks/paris-jug-2026/
   description: Liste de talks donnés lors de la conférence Paris JUG
@@ -605,6 +675,41 @@
     source: https://github.com/devrel-workshop/ai-as-lib-workshop
     slides: https://docs.google.com/presentation/d/e/2PACX-1vTe-mIXLiA4JN2zeEopcq15GY6FhtjVKuNz5BGqR-w_79QoCHc5U-wg9V8XqfTTzvYhmSkEIAZHAb9E/pub
     replay: null
+- title: 🎤 Talks donnés à MiXiT 🎤
+  link: /talks/mixit-2026/
+  description: Liste de talks donnés lors de la conférence MiXiT
+  image: conferences/mixit-2026.png
+  author: wilda
+  year: '2026'
+  date: '2026-04-16'
+  name: MiXiT
+  postDate: 2026-04-16
+  talksUrl: mixit-2026
+  displayDate: 16 avril 2026
+  excerpt: Workshop donné lors de MiXiT 2026
+  categories: Conférences
+  talks:
+    - title: 'Développer avec l''IA : et si c''était aussi simple qu''ajouter une librairie ?'
+      id: ai-lib-workshop
+      location: Lyon (🇫🇷)
+      language: Français
+      date: Jeudi 16 avril 2026
+      time: 10h00 - 12h00
+      duration: 2h
+      pitch: |
+        Intégrer de l'intelligence artificielle (IA) dans nos développements peut nous paraître plus complexe que de les utiliser dans notre quotidien.
+        
+        Dois-je apprendre un nouveau langage ou une nouvelle stack ?
+        Durant ce workshop nous vous proposons de vous donner tous les éléments pour intégrer l'IA sans quitter votre langage de prédilection : Java 😍. Ce sera l'occasion de découvrir les Frameworks du moments : LangChain4j, Quarkus, ...
+        
+        Nous vous invitons à découvrir toutes les facettes d'un chatbot avec l'IA générative (customiser un prompt, rajouter vos données (RAG), appeler des outils locaux ou distants (MCP) et créer des agents) mais aussi parce que l’IA ne se limite pas aux chatbots : faire de la transcription, créer de l'audio ou même faire un traducteur.
+        
+        À la suite de ce talk vous repartirez avec une boîte à outils vous permettant d'intégrer simplement la puissance des modèles d'IA au sein de vos développements de tous les jours.
+        Et, toujours pour vous simplifier la vie, venez juste avec votre ordinateur et un navigateur Internet, on se charge du reste pour vous construire un environnement de développement aux petits oignons grâce aux CDE.
+      source: https://github.com/devrel-workshop/ai-as-lib-workshop
+      slides: https://docs.google.com/presentation/d/e/2PACX-1vQBZXgGHPm9brvdYouNhOFbmlu1GdvwJnZaYMwkqg2zO6FTjlLIPJeYQkam9kycXb0oPAsYA8bMlx7X/pub#slide=id.g3c8983d27d6_0_85
+      replay:
+
 - title: 🎤 Talks donnés à Voxxed Days Zurich 🎤
   link: /talks/voxxed-days-zurich-2026/
   description: Liste de talks donnés lors de la conférence Voxxed Days Zurich
@@ -642,6 +747,43 @@
     source: https://github.com/philippart-s/jbang
     slides: https://docs.google.com/presentation/d/e/2PACX-1vQwqkCEtCq9423LQVToBolKPfXXlPpo-d4uLOhqQV8SnW6zwXPAjyxppK70UriKtkgCNC5z7HYCaVbk/pub
     replay: https://youtu.be/ud2cUozbiL8?si=WVVJuxeBSGU__Fhg
+- title: 🎤 Talks donnés au meetup IAAM 🎤
+  link: /talks/iaam-2026/
+  description: Liste de talks donnés lors du meetup Intelligence Artificielle Aix Marseille
+  image: conferences/iaam-2026.png
+  author: wilda
+  year: '2026'
+  date: '2026-03-05'
+  name: Meetup IAAM
+  postDate: 2026-03-05
+  talksUrl: iaam-2026
+  displayDate: 5 mars 2026
+  excerpt: Talk donné lors du meetup IAAM #8
+  categories: Conférences
+  talks:
+    - title: Et si on apprenait à une IA à jouer à chifoumi ? 🪨📃✂
+      id: chifoumi
+      location: Marseille (🇫🇷)
+      language: Français
+      date: Jeudi 5 mars 2026
+      time: 19h00 - 20h00
+      duration: 1 heure
+      pitch: |
+        L'intelligence artificielle ne se limite pas à l'IA générative avec les grands modèles de langage (LLM) et modèles spécialisés dans la générations d'images et de vidéos.
+
+        Depuis de nombreuses années, elle est déjà utilisée dans de multiples domaines : médical, trafic routier, industrie, et bien d’autres.
+        Et si je vous proposais d'aller regarder cela de plus près ?
+        Tout d'abord en comprenant comment fonctionne le machine learning dans cette branche de l'IA, puis, en spécialisant un modèle pour lui apprendre de nouvelles connaissances.
+   
+        C'est ce que l'on fera en spécialisant (via le fine tuning) le modèle YOLO (conçu pour détecter des objets) pour lui apprendre à non plus détecter des personnes ou des voitures mais à jouer à chifoumi 🪨 📃 ✂ !
+  
+        Mais pas de panique, on ne quittera pas notre casquette de développeuse ou développeur pour autant, ce sera l'occasion de vous montrer qu'en choisissant les bons outils c'est à notre portée.
+    
+        Arrivé•es en débutantes, débutants ou juste curieuses et curieux, vous repartirez en sachant customiser de A à Z un modèle d'IA et créer son application l'utilisant.
+      source: https://github.com/ovh/public-cloud-examples/tree/main/ai/rock-paper-scissors
+      slides: https://docs.google.com/presentation/d/e/2PACX-1vTaZBtvAiLSwUXRl7c7r3W8ewI0pZ3wJTgCOgBvCArLwYFitGpOnJVwAh4KDB3dYeTDPmoypAh0BVf2/pub?start=false&loop=false&delayms=3000#slide=id.p
+      replay:
+
 - title: 🎤 Talks donnés à Touraine Tech 🎤
   link: /talks/tnt-26/
   description: Liste de talks donnés lors de la conférence Touraine Tech

@@ -19,6 +19,12 @@ Vous pouvez aussi lister les retrouver dans [la liste des conférences]({site.ur
   {/for}
 
 
+## 🪨📃✂️ Et si on apprenait à une IA à jouer à chifoumi ?
+---
+{#for talk in cdi:myConfs.getByIds("chifoumi")}
+- [{talk.name} - {talk.date}]({site.url}/talks/{talk.talksUrl}/#{talk.id})
+{/for}
+
 ## ☕️ Full stack Java, du dev à la prod en passant par l’infra 🏗️
 ---
 {#for talk in cdi:myConfs.getByIds("full-stack-java")}
